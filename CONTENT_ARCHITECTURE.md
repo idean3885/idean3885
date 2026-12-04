@@ -67,7 +67,7 @@
 GitHub Profile README (허브)
   ├──→ Blog (블로그 링크)
   ├──→ Personal Projects (개인 프로젝트 링크)
-  └──→ Measure Labs (backend-measure-labs 조직 · 랩 링크)
+  └──→ Experiments (backend-experiments 조직 · 실험 링크)
 
 Blog 홈 소개 섹션 (깊이)
   ├──→ 포커스 영역별 포스트 링크
@@ -130,7 +130,7 @@ Blog Repo About (메타데이터)
 - AI 엔지니어링(모델 학습·RAG·Agent 설계) 포장 금지. 도구 아키텍처 판단(분리 vs 통합)·워크플로우 자동화로 서술
 - **trip-planner 표면 분리**: 이력서/포트폴리오에서는 제외. 공개 허브(README)에는 외부 자산·풀스택 사이드로 유지
 - 운영 중이거나 지속 관리하는 자산만 노출한다
-- **측정 랩**: 백엔드 동작을 직접 구성해 잰 실험은 backend-measure-labs 조직에 모으고, 개인 프로젝트 절 아래 하위 묶음으로 조직 링크와 랩 목록을 둔다. 랩 상세(수치 · 결론)는 각 랩 README 에 두고 허브는 한 줄 설명까지만
+- **실험**: 백엔드 동작을 직접 구성해 잰 실험은 backend-experiments 조직에 모으고, 개인 프로젝트 절 아래 하위 묶음으로 조직 링크와 실험 목록을 둔다. 실험 상세(수치 · 결론)는 각 실험 레포 README 에 두고 허브는 한 줄 설명까지만
 
 ## 현황 (Last Updated: 2026-10-27)
 
