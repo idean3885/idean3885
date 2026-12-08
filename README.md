@@ -30,17 +30,12 @@ Spring Boot·Kubernetes 기반 멀티테넌시 서비스를 개발·운영하는
 
 #### 실험
 
-궁금한 백엔드 동작을 직접 구성하고 재 보는 실험입니다.
+궁금한 백엔드 동작을 직접 구성해 재현하고 측정한 실험을 모았습니다.
 
 모아 두는 곳 → [backend-experiments](https://github.com/backend-experiments)
 
-- [kafka-log-consumer-lag-and-loss](https://github.com/backend-experiments/kafka-log-consumer-lag-and-loss) - Kafka 로그 소비가 밀릴 때 메모리가 어디서 오르는지, acks · 커밋 순서별 유실 · 중복을 재현
+- [kafka-log-consumer-lag-and-loss](https://github.com/backend-experiments/kafka-log-consumer-lag-and-loss) - 실시간 로그 Kafka 소비가 밀려 메모리 상한에 닿을 때와 ES · 커넥터가 재시작될 때, 무엇이 실패하고 무엇을 잃는지 재현
 - [batch-chunk-recovery](https://github.com/backend-experiments/batch-chunk-recovery) - 배치가 실행 중에 죽거나 긴 범위를 복구할 때 청크 커밋 · 재시도 · 힙 피크를 재현
-- [apisix-standalone-swap](https://github.com/backend-experiments/apisix-standalone-swap) - APISIX 뒤 앱 컨테이너를 교체할 때 진행 중 다운로드가 끊기지 않는 방식을 확인
-- [apisix-standalone-rolling](https://github.com/backend-experiments/apisix-standalone-rolling) - APISIX standalone 단일 노드에서 배포 방식별로 롤링 배포 중 요청이 끊기는지 측정
-- [grpc-vs-rest](https://github.com/backend-experiments/grpc-vs-rest) - 같은 도메인 코어에 gRPC 와 REST 를 붙여 속도를 비교
-- [spring-read-write-splitting](https://github.com/backend-experiments/spring-read-write-splitting) - Spring · JPA 읽기 분리(조회는 레플리카) 구성과 효과
-- [pinpoint-storage-outage](https://github.com/backend-experiments/pinpoint-storage-outage) - 핀포인트 서버 장애 때 에이전트를 붙인 앱에 커넥션 · 메모리가 쌓이는지 재현
 
 ### Blog
 
